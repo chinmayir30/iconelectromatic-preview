@@ -1,6 +1,6 @@
 # PROJECT-STATE.md - Icon Electromatic website
 
-Last updated: 2026-11-26
+Last updated: 2026-12-09
 Rule: update this file at the end of every task. Never write passwords, keys or tokens here.
 
 ## Goal
@@ -10,7 +10,7 @@ an indexable page with unique content, and that is handed over with documentatio
 client-owned accounts and one year of maintenance.
 
 ## Current stage
-Phase 6 - Final handover corrections and verification. Hero headline formatted into three lines; product card OEM logos sized to compact 20px badge footprint matching original text label in corner; divider line above hero stats removed in dark and light themes; product card application badges constrained with max-width and ellipsis to ensure proper alignment without overflowing cards; Insights section header line spacing and typography aligned with Events section header; light theme secondary text color darkened from #334155 to #1e293b for higher contrast and legibility; Contact Us form Target Office field locked strictly to India (Bengaluru HQ); light theme product card OEM logo badge overrides corrected to solid white background for high contrast (2026-11-27). Production deployment
+Phase 6 - Final handover corrections and verification. Hero headline formatted into three lines; product card OEM logos sized to compact 20px badge footprint matching original text label in corner; divider line above hero stats removed in dark and light themes; product card application badges constrained with max-width and ellipsis to ensure proper alignment without overflowing cards; Insights section header line spacing and typography aligned with Events section header; light theme secondary text color darkened from #334155 to #1e293b for higher contrast and legibility; Contact Us form Target Office field locked strictly to India (Bengaluru HQ); light theme product card OEM logo badge overrides corrected to solid white background for high contrast (2026-11-27); removed SEO editing controls from the Admin CMS (both SEO Settings tab and per-product Add/Edit SEO fields) while preserving automatic public SEO (2026-12-09). Production deployment
 and recovery operations remain client-owned and have not started; frontend CSP
 enforcement remains deferred until the host and approved resource origins are
 confirmed and report-only checks are complete.
